@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kuza: learn with an AI tutor and real teachers</title>
+<meta name="claude:search" content="Landing page mockup for Kuza, an AI-powered learning platform that pairs an AI tutor with real teachers for academics and games like chess. Shows a tutor chat, teacher profiles and a parent progress dashboard. Resembles Khanmigo or Duolingo style education sites. Blue, teal and orange palette.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F9FB;--surface:#fff;--ink:#12263F;--muted:#51647A;--blue:#12263F;--teal:#17928D;--tealsoft:#DDF3F1;--orange:#E8791C;--orangesoft:#FDEBD8;--line:#DCE5EC;--onblue:#fff;--shadow:0 12px 32px rgba(18,38,63,.12);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1826;--surface:#14263A;--ink:#EAF1F7;--muted:#A3B4C4;--blue:#0A1420;--teal:#3CC4BD;--tealsoft:#123A3F;--orange:#F59B4B;--orangesoft:#3B2A1A;--line:#26405A;--shadow:0 12px 32px rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1826;--surface:#14263A;--ink:#EAF1F7;--muted:#A3B4C4;--blue:#0A1420;--teal:#3CC4BD;--tealsoft:#123A3F;--orange:#F59B4B;--orangesoft:#3B2A1A;--line:#26405A;--shadow:0 12px 32px rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Nunito,Poppins,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3{line-height:1.15;margin:0}h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em}h3{font-size:1.15rem;font-weight:800}p{margin:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.lead{color:var(--muted);max-width:56ch;margin-top:14px}
+.btn{display:inline-block;border:0;cursor:pointer;font:800 1rem/1 Nunito,sans-serif;padding:15px 24px;border-radius:999px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.btn-o{background:var(--orange);color:#1b1206}.btn-t{background:var(--teal);color:#fff}.btn-g{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.btn-sm{padding:11px 18px;font-size:.92rem}
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.4rem}
+.logo i{display:grid;place-items:center;width:36px;height:36px;border-radius:12px 12px 12px 4px;background:var(--teal);color:#fff;font-style:normal}
+.links{display:flex;gap:26px;margin-left:auto;font-weight:600;color:var(--muted)}.links a:hover{color:var(--ink)}
+.nav .acts{display:flex;gap:10px}
+/* hero */
+.hero{padding:64px 0 96px;background:linear-gradient(180deg,var(--tealsoft),var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4rem);font-weight:800;letter-spacing:-.03em}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.proof{display:flex;gap:22px;margin-top:30px;color:var(--muted);font-size:.95rem;flex-wrap:wrap}.proof b{color:var(--ink)}
+/* chat */
+.chat{background:var(--surface);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);overflow:hidden}
+.chat-h{display:flex;align-items:center;gap:12px;padding:14px 20px;background:var(--blue);color:var(--onblue)}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--teal);font-weight:800;color:#fff;flex:none}
+.chat-h small{display:block;opacity:.8;font-size:.78rem}
+.msgs{padding:20px;display:flex;flex-direction:column;gap:12px}
+.m{max-width:88%;padding:12px 16px;border-radius:18px;font-size:.98rem;line-height:1.5}
+.me{align-self:flex-end;background:var(--orange);color:#1b1206;border-bottom-right-radius:5px}
+.ai{align-self:flex-start;background:var(--tealsoft);border-bottom-left-radius:5px}
+.ai ol{margin:8px 0 0;padding-left:20px}
+.m code{background:var(--surface);padding:1px 7px;border-radius:6px;font-weight:700}
+.typing span{display:inline-block;width:7px;height:7px;margin-right:4px;border-radius:50%;background:var(--teal);animation:b 1.2s infinite}
+.typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+@keyframes b{0%,60%,100%{opacity:.3}30%{opacity:1}}
+.inp{display:flex;gap:10px;padding:14px 20px;border-top:1px solid var(--line);color:var(--muted)}
+.inp div{flex:1;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.95rem}
+/* subjects */
+.subs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.sub{padding:22px;border-radius:22px;background:var(--surface);border:1px solid var(--line);transition:transform .15s,border-color .15s}
+.sub:hover{transform:translateY(-3px);border-color:var(--teal)}
+.sub .ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;font-size:1.7rem;margin-bottom:14px;background:var(--tealsoft)}
+.sub:nth-child(3n) .ic{background:var(--orangesoft)}
+.sub p{color:var(--muted);font-size:.92rem}
+.sub.wide{grid-column:span 2;background:var(--blue);color:var(--onblue);border:0}.sub.wide p{color:#C5D3E0}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;position:relative}
+.step{padding:0 28px 0 0}
+.step b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--orange);color:#1b1206;font-size:1.2rem;margin-bottom:16px}
+.step p{color:var(--muted);margin-top:8px}
+/* tutor */
+.tutor{background:var(--blue);color:var(--onblue)}
+.tutor .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.tutor .lead{color:#C5D3E0}
+.tutor ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.tutor li{display:flex;gap:12px}.tutor li:before{content:"✓";flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:.85rem;margin-top:2px}
+.tutor .chat{color:var(--ink)}
+.handoff{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 20px 20px;padding:14px 16px;border-radius:16px;background:var(--orangesoft);font-size:.92rem}
+/* teachers */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.teach{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;transition:transform .15s,box-shadow .15s}
+.teach:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.ph{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.5rem;color:#fff;margin-bottom:14px}
+.teach .meta{color:var(--muted);font-size:.92rem;margin:4px 0 14px}
+.tag{display:inline-block;background:var(--tealsoft);border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:600;margin:0 6px 6px 0}
+.teach .row{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:10px}
+.star{color:var(--orange);font-weight:800}
+/* parent dashboard */
+.par{background:var(--tealsoft)}
+.dash{margin-top:40px;background:var(--surface);border:1px solid var(--line);border-radius:30px;box-shadow:var(--shadow);overflow:hidden}
+.dtop{display:flex;align-items:center;gap:14px;padding:18px 26px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.dtop .sw{margin-left:auto;display:flex;gap:8px}.sw span{padding:7px 14px;border-radius:999px;border:1px solid var(--line);font-size:.88rem;font-weight:600}.sw .on{background:var(--blue);color:var(--onblue);border-color:var(--blue)}
+.dbody{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;padding:26px}
+.panel{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--bg)}
+.panel h3{font-size:1rem;margin-bottom:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;grid-column:1/-1}
+.kpi{padding:16px 18px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.kpi b{font-size:1.9rem;display:block;line-height:1.1}.kpi span{color:var(--muted);font-size:.88rem}
+.good{color:var(--teal)}
+.bars{display:flex;align-items:flex-end;gap:10px;height:90px}
+.bars i{flex:1;border-radius:8px 8px 3px 3px;background:var(--teal)}.bars i.x{background:var(--line)}
+.bl{display:flex;gap:10px;color:var(--muted);font-size:.78rem;margin-top:6px}.bl span{flex:1;text-align:center}
+.fb{display:flex;gap:12px;margin-bottom:14px}.fb:last-child{margin-bottom:0}.fb p{font-size:.92rem;color:var(--muted)}.fb b{font-size:.95rem}
+.up{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:.92rem}.up:last-child{border:0}
+.up span{color:var(--muted)}
+.focus{background:var(--orangesoft)}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.trust div{padding-top:18px;border-top:4px solid var(--teal)}.trust div:nth-child(2){border-color:var(--orange)}.trust div:nth-child(3){border-color:var(--blue)}
+.trust p{color:var(--muted);margin-top:8px}
+/* cta + footer */
+.cta{padding:0 0 88px}.cta .box{background:var(--orange);color:#1b1206;border-radius:32px;padding:56px 32px;text-align:center}
+.cta .btn{background:var(--blue);color:var(--onblue);margin-top:22px}
+footer{background:var(--blue);color:#C5D3E0;padding:56px 0 40px}
+.fg{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+footer h4{color:#fff;margin:0 0 12px;font-size:1rem}footer a{display:block;margin:6px 0}footer a:hover{color:#fff}
+.soc{display:flex;gap:10px;margin-top:14px}.soc span{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;font-weight:800;color:#fff;font-size:.85rem}
+.copy{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem}
+@media (max-width:900px){
+ .links{display:none}.nav .acts{margin-left:auto}
+ .hero .wrap,.tutor .wrap,.dbody,.fg{grid-template-columns:1fr}
+ .subs{grid-template-columns:repeat(2,1fr)}.tgrid,.trust{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr;gap:28px}section{padding:64px 0}
+}
+@media (max-width:520px){.kpis{grid-template-columns:1fr}.sub.wide{grid-column:span 2}.nav .btn-g{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav">
+ <a class="logo" href="#top"><i>K</i>Kuza</a>
+ <div class="links"><a href="#how">How it works</a><a href="#subjects">Subjects</a><a href="#parents">For parents</a><a href="#teachers">For teachers</a></div>
+ <div class="acts"><a class="btn btn-g btn-sm" href="#top">Log in</a><a class="btn btn-o btn-sm" href="#how">Get started</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <h1>Get unstuck with an AI tutor. Get further with a real teacher.</h1>
+  <p class="lead">Kuza helps students ages 8 to 18 learn maths, languages, coding, chess and more. The AI tutor is there at 7pm when homework gets hard. A teacher takes over when it’s time to go deeper.</p>
+  <div class="ctas"><a class="btn btn-o" href="#how">Start learning</a><a class="btn btn-g" href="#teachers">Find a teacher</a></div>
+  <div class="proof"><span><b>1,200+</b> vetted teachers</span><span><b>40</b> subjects and games</span><span><b>Parent-approved</b> every step</span></div>
+ </div>
+ <div class="chat" aria-label="Sample conversation with the Kuza AI tutor">
+  <div class="chat-h"><div class="av">K</div><div>Kuza tutor<small>Maths · Form 2</small></div></div>
+  <div class="msgs">
+   <div class="m me">How do I solve 2x + 6 = 14? I keep getting it wrong.</div>
+   <div class="m ai">Good question! Let’s do it together. What could we do to both sides to get <code>2x</code> alone?</div>
+   <div class="m me">Take away 6?</div>
+   <div class="m ai">Exactly. So now we have <code>2x = 8</code>. What’s the next move?</div>
+   <div class="m ai typing" aria-label="Tutor is typing"><span></span><span></span><span></span></div>
+  </div>
+  <div class="inp"><div>Type your answer…</div><span class="btn btn-t btn-sm">Send</span></div>
+ </div>
+</div></header>
+
+<section id="subjects"><div class="wrap">
+ <h2>Learn what’s on the timetable, and what’s just for fun</h2>
+ <p class="lead">From school subjects to the games that train the mind.</p>
+ <div class="subs">
+  <div class="sub"><div class="ic">➗</div><h3>Maths</h3><p>Fractions to calculus</p></div>
+  <div class="sub"><div class="ic">🔬</div><h3>Science</h3><p>Biology, chemistry, physics</p></div>
+  <div class="sub"><div class="ic">🗣️</div><h3>Languages</h3><p>English, Kiswahili, French</p></div>
+  <div class="sub"><div class="ic">💻</div><h3>Coding</h3><p>Scratch, Python, web</p></div>
+  <div class="sub wide"><div class="ic">♟️</div><h3>Chess</h3><p>Openings, tactics and endgames, with live coaching from rated players.</p></div>
+  <div class="sub"><div class="ic">🎵</div><h3>Music</h3><p>Piano, guitar, theory</p></div>
+  <div class="sub"><div class="ic">🧩</div><h3>Strategy games</h3><p>Think ahead, play smart</p></div>
+ </div>
+</div></section>
+
+<section id="how" style="background:var(--surface)"><div class="wrap">
+ <h2>From “I’m stuck” to a teacher who knows your name</h2>
+ <div class="steps">
+  <div class="step"><b>1</b><h3>Tell us your goals</h3><p>Pick subjects, set a goal like “pass Form 3 maths”, and a parent approves the plan.</p></div>
+  <div class="step"><b>2</b><h3>Learn with your AI tutor</h3><p>Practice, ask questions and get hints any time. The tutor never just hands over answers.</p></div>
+  <div class="step"><b>3</b><h3>Get matched with a teacher</h3><p>We match by subject, style and schedule, and share what the tutor has learned about you.</p></div>
+ </div>
+</div></section>
+
+<section class="tutor"><div class="wrap">
+ <div>
+  <h2>A tutor that teaches, not just answers</h2>
+  <p class="lead">Kuza asks guiding questions, checks understanding and adapts to each student’s pace.</p>
+  <ul>
+   <li><span><b>Step by step.</b> Breaks problems into small moves a student can own.</span></li>
+   <li><span><b>Knows when to stop.</b> Flags struggles so a teacher can step in.</span></li>
+   <li><span><b>Built for young learners.</b> Age-appropriate language and filtered content.</span></li>
+  </ul>
+ </div>
+ <div class="chat" aria-label="Sample chess conversation">
+  <div class="chat-h"><div class="av">K</div><div>Kuza tutor<small>Chess · Tactics</small></div></div>
+  <div class="msgs">
+   <div class="m me">Why did I lose my queen so fast?</div>
+   <div class="m ai">Let’s replay it. Look at move 12. Which of your pieces was defended, and which wasn’t?
+    <ol><li>Find the undefended piece</li><li>Spot the enemy knight’s fork</li><li>Try a safer move</li></ol></div>
+   <div class="m me">My queen wasn’t defended!</div>
+   <div class="m ai">Yes! That’s called a loose piece. 🎯 Want a 5-minute puzzle set on this?</div>
+  </div>
+  <div class="handoff"><span><b>Keeps missing forks?</b> Book a coach to work on it live.</span><a class="btn btn-o btn-sm" href="#teachers">Find a coach</a></div>
+ </div>
+</div></section>
+
+<section id="teachers"><div class="wrap">
+ <h2>Real teachers, picked for your child</h2>
+ <p class="lead">Every teacher is ID-checked, background-screened and trained on child safety.</p>
+ <div class="tgrid">
+  <div class="teach"><div class="ph" style="background:var(--teal)">AW</div><h3>Amina Wanjiru</h3><p class="meta">Maths and Science · 9 years teaching</p><span class="tag">KCSE</span><span class="tag">Primary</span><span class="tag">English, Kiswahili</span>
+   <div class="row"><div><span class="star">★ 4.9</span> <small>(212)</small><br><small>Free: Tue, Thu evenings</small></div><a class="btn btn-t btn-sm" href="#top">Book a session</a></div></div>
+  <div class="teach"><div class="ph" style="background:var(--orange);color:#1b1206">DO</div><h3>Daniel Otieno</h3><p class="meta">Chess coach · FIDE-rated</p><span class="tag">Beginner to club</span><span class="tag">Online</span>
+   <div class="row"><div><span class="star">★ 4.8</span> <small>(134)</small><br><small>Free: Sat mornings</small></div><a class="btn btn-t btn-sm" href="#top">Book a session</a></div></div>
+  <div class="teach"><div class="ph" style="background:var(--blue)">GM</div><h3>Grace Mutua</h3><p class="meta">Coding and Maths · Software engineer</p><span class="tag">Scratch</span><span class="tag">Python</span><span class="tag">Ages 8-14</span>
+   <div class="row"><div><span class="star">★ 5.0</span> <small>(87)</small><br><small>Free: Mon, Wed, Fri</small></div><a class="btn btn-t btn-sm" href="#top">Book a session</a></div></div>
+ </div>
+</div></section>
+
+<section class="par" id="parents"><div class="wrap">
+ <h2>See how your child is really doing</h2>
+ <p class="lead">A calm, clear parent portal. No guessing, no chasing teachers for updates.</p>
+ <div class="dash" role="img" aria-label="Sample parent dashboard for a student named Zuri">
+  <div class="dtop"><div class="av" style="background:var(--orange);color:#1b1206">Z</div><div><b>Zuri Njoroge</b><br><small style="color:var(--muted)">Form 2 · Parent view</small></div>
+   <div class="sw"><span class="on">This term</span><span>This month</span></div></div>
+  <div class="dbody">
+   <div class="kpis">
+    <div class="kpi"><b>78%</b><span>Maths mastery <em class="good" style="font-style:normal">▲ 12% since September</em></span></div>
+    <div class="kpi"><b>94%</b><span>Session attendance</span></div>
+    <div class="kpi"><b>18 days</b><span>Current study streak</span></div>
+   </div>
+   <div class="panel"><h3>Progress over 8 weeks</h3>
+    <svg viewBox="0 0 420 170" width="100%" aria-hidden="true"><g stroke="var(--line)" stroke-width="1"><line x1="10" y1="30" x2="410" y2="30"/><line x1="10" y1="80" x2="410" y2="80"/><line x1="10" y1="130" x2="410" y2="130"/></g>
+     <polyline fill="none" stroke="var(--teal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="20,125 75,112 130,116 185,90 240,82 295,60 350,52 400,36"/>
+     <polyline fill="none" stroke="var(--orange)" stroke-width="3" stroke-dasharray="6 6" points="20,130 75,125 130,120 185,112 240,104 295,98 350,92 400,86"/>
+     <circle cx="400" cy="36" r="6" fill="var(--teal)"/></svg>
+    <div class="bl" style="margin-top:2px"><span style="text-align:left">Week 1</span><span style="text-align:right">Week 8</span></div>
+    <p style="font-size:.85rem;color:var(--muted);margin-top:8px"><b class="good">Zuri</b> (solid) vs. <b style="color:var(--orange)">class average</b> (dashed)</p></div>
+   <div class="panel"><h3>Attendance, last 6 weeks</h3>
+    <div class="bars"><i style="height:100%"></i><i style="height:100%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:100%"></i><i class="x" style="height:35%"></i></div>
+    <div class="bl"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span></div></div>
+   <div class="panel"><h3>Strengths and focus areas</h3>
+    <span class="tag">Algebra</span><span class="tag">Reading fluency</span><span class="tag">Problem solving</span><br>
+    <span class="tag" style="background:var(--orangesoft)">Geometry proofs</span><span class="tag" style="background:var(--orangesoft)">Essay structure</span></div>
+   <div class="panel"><h3>Teacher feedback</h3>
+    <div class="fb"><div class="av" style="background:var(--teal)">AW</div><div><b>Amina W. · 2 days ago</b><p>Zuri explained her own working today. Confidence is up and she’s ready for quadratics.</p></div></div>
+    <div class="fb"><div class="av" style="background:var(--blue)">K</div><div><b>Kuza tutor · this week</b><p>Practiced 6 geometry problems. Needs more help with proofs.</p></div></div></div>
+   <div class="panel focus"><h3>Coming up</h3>
+    <div class="up"><b>Maths with Amina</b><span>Thu 5:00pm</span></div>
+    <div class="up"><b>Chess with Daniel</b><span>Sat 10:00am</span></div>
+    <div class="up"><b>Geometry quiz</b><span>Mon</span></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Safe for children, clear for parents</h2>
+ <div class="trust">
+  <div><h3>Child safety first</h3><p>Filtered, age-appropriate AI. Any worrying message goes to a human for review.</p></div>
+  <div><h3>Parents stay in control</h3><p>Approve teachers, set screen-time limits, and watch session summaries.</p></div>
+  <div><h3>Your data stays private</h3><p>We follow Kenya’s Data Protection Act, ask for parental consent, and never sell student data.</p></div>
+ </div>
+</div></section>
+
+<div class="cta"><div class="wrap"><div class="box"><h2>Ready to see Kuza in action?</h2><p style="margin-top:10px">Try the first week free. No card needed.</p><a class="btn" href="#top">Get started</a></div></div></div>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><div class="logo" style="color:#fff"><i>K</i>Kuza</div><p style="margin-top:12px;max-width:30ch">Learning that grows with every student. Kuza means “to grow” in Kiswahili.</p>
+   <div class="soc"><span>X</span><span>in</span><span>IG</span><span>YT</span></div></div>
+  <div><h4>Product</h4><a href="#how">How it works</a><a href="#subjects">Subjects</a><a href="#teachers">Teachers</a></div>
+  <div><h4>For families</h4><a href="#parents">Parent portal</a><a href="#top">Safety</a><a href="#top">Pricing</a></div>
+  <div><h4>Contact</h4><a href="#top">hello@kuza.example</a><a href="#top">Nairobi, Kenya</a><a href="#top">Become a teacher</a></div>
+ </div>
+ <div class="copy">© 2026 Kuza. Concept mockup with placeholder content.</div>
+</div></footer>
+</body>
+</html>
